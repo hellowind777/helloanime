@@ -1,0 +1,4 @@
+interface:
+  display_name: "HelloAnime"
+  short_description: "把参考图或创意需求转成日式 2D 番剧角色、场景、道具、分镜与视频提示词"
+  default_prompt: "基于日式 2D 动漫番剧通用母版，帮我反推并生成可直接用于出图或视频的提示词。"
