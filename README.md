@@ -1,5 +1,7 @@
 # HelloAnime
 
+[中文说明](./README_CN.md)
+
 HelloAnime is a reusable skill for turning reference images, existing art direction, or plain-language ideas into structured prompts for Japanese 2D anime series visuals.
 
 It preserves the original master style system instead of flattening it into generic “anime prompt” output. The skill keeps the design philosophy, module boundaries, prompt structure, and visual constraints needed for consistent character, scene, prop, storyboard, and video generation.
