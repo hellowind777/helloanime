@@ -18,6 +18,7 @@ Avoid changes that weaken the core style system or blur the difference between c
 
 - Keep the skill name and repository name as `helloanime`
 - Preserve the master constraints in `references/prefix.md`
+- Preserve the txt export convention in `references/output_convention.md`
 - Do not replace the repository with generic “anime style” prompts
 - Keep derivative modules identity-safe and continuity-oriented
 - Prefer small, explicit edits over broad rewrites

@@ -13,6 +13,7 @@ It preserves the original master style system instead of flattening it into gene
 - Extend a base design into derivative variants without losing identity anchors
 - Keep outputs aligned with a unified anime-series visual grammar
 - Preserve director-level planning constraints for lighting, color, pacing, and mood
+- Save generated prompts as `.txt` files inside the current project when prompt output is part of the task
 
 ## Included modules
 
@@ -28,6 +29,10 @@ It preserves the original master style system instead of flattening it into gene
   - Master positioning
   - Scope
   - Core design philosophy
+
+- `references/output_convention.md`
+  - Workspace output rules for `.txt` prompt files
+  - Naming and directory conventions
 
 ### Character
 
@@ -104,6 +109,7 @@ helloanime/
 - Then read only the module files needed for the current task
 - Use the derivative references when continuity matters
 - Use the director references when the task is about shot language, pacing, or planning rather than a single still image
+- When the task includes real prompt generation in a project workspace, also write `.txt` files to `prompts/helloanime/`
 
 ## License
 
